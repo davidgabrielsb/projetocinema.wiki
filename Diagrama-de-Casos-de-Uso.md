@@ -210,6 +210,7 @@
 * **12A – Falha na conexão:**
   O sistema informa indisponibilidade do serviço.
 
-* Diagrama Casos de Uso
+
+## Diagrama Casos de Uso
 ![ProjetoCinema](https://github.com/user-attachments/assets/4ac8e473-4fae-4684-967b-61251a120617)
 
