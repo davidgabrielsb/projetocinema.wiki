@@ -3,214 +3,56 @@
 
 ---
 
-## 1. Consultar Filmes em Cartaz
+## 1. Consultar lista oficial de filmes da ANCINE<img width="710" height="410" alt="image" src="https://github.com/user-attachments/assets/b67ca254-ad5a-4533-a978-e852e902d652" />
 
-**Ator:** Cliente
+## 2. Gerenciar Filmes
+<img width="719" height="443" alt="image" src="https://github.com/user-attachments/assets/88edf1dc-1a9a-4fdd-bfd2-9068a8f51042" />
 
-### Fluxo Principal
+## 3. Gerenciar Salas
+<img width="708" height="421" alt="image" src="https://github.com/user-attachments/assets/37e97328-32ac-4c6f-9313-2b2449790d2d" />
 
-1. O cliente acessa o sistema.
-2. O sistema exibe a lista de filmes em cartaz.
-3. O cliente visualiza informações como horário, sala e descrição.
+## 4. Gerenciar Sessões
+<img width="713" height="380" alt="image" src="https://github.com/user-attachments/assets/fc2c958a-fc8f-4969-97aa-2bd6324eeb17" />
 
-### Fluxos Alternativos
+## 5. Gerar Relatórios
+<img width="711" height="367" alt="image" src="https://github.com/user-attachments/assets/b608da35-7135-4370-a1e5-b9cdc3addf1c" />
 
-* **1A – Nenhum filme disponível:**
-  O sistema informa que não há filmes em cartaz.
+## 6. Enviar relatórios à ANCINE
+<img width="708" height="393" alt="image" src="https://github.com/user-attachments/assets/07070bd6-af38-4fb9-873a-353d0067a01a" />
 
----
+## 7. Consultar Filmes em Cartaz
+<img width="710" height="319" alt="image" src="https://github.com/user-attachments/assets/026316f9-5b52-46df-9609-64a947715b5f" />
 
-## 2. Comprar Ingresso
+## 8. Reservar Assento
+<img width="716" height="352" alt="image" src="https://github.com/user-attachments/assets/91fa3e22-5723-4b8a-b881-132c38b52285" />
 
-**Ator:** Cliente
+## 9. Comprar Ingresso
+<img width="705" height="394" alt="image" src="https://github.com/user-attachments/assets/6836d411-fa7a-4437-bd60-2c6f761b4425" />
 
-### Fluxo Principal
+## 10. Efetuar Pagamento
+<img width="720" height="397" alt="image" src="https://github.com/user-attachments/assets/923f569d-1d1e-460b-9118-fa85b412dffc" />
 
-1. O cliente seleciona um filme.
-2. O cliente escolhe a sessão desejada.
-3. O cliente seleciona o assento.
-4. O sistema solicita o pagamento.
-5. O cliente realiza o pagamento.
-6. O sistema confirma o pagamento.
-7. O sistema emite o ingresso.
+## 11. Emitir Ingressos
+<img width="713" height="327" alt="image" src="https://github.com/user-attachments/assets/34cbe395-df80-4910-9355-f80b8977cd69" />
 
-### Fluxos Alternativos
-
-* **2A – Pagamento recusado:**
-  O sistema informa falha no pagamento e permite nova tentativa.
-
-* **2B – Assento indisponível:**
-  O sistema informa que o assento já foi reservado e solicita nova escolha.
-
-* **2C – Meia-entrada:**
-  O cliente opta por meia-entrada e o sistema executa o caso “Validar Direito à Meia-Entrada”.
-
----
-
-## 3. Reservar Assento
-
-**Ator:** Cliente
-
-### Fluxo Principal
-
-1. O cliente acessa a sessão desejada.
-2. O sistema exibe o mapa de assentos.
-3. O cliente seleciona um assento disponível.
-4. O sistema registra a reserva temporária.
-
-### Fluxos Alternativos
-
-* **3A – Assento já reservado:**
-  O sistema impede a seleção e solicita outro assento.
-
----
-
-## 4. Comprar Meia-Entrada
-
-**Ator:** Cliente
-
-### Fluxo Principal
-
-1. O cliente seleciona a opção meia-entrada.
-2. O sistema solicita comprovação.
-3. O sistema valida o direito ao benefício.
-4. O sistema aplica o desconto na compra.
-
-### Fluxos Alternativos
-
-* **4A – Documento inválido:**
-  O sistema nega o desconto e oferece compra como inteira.
-
----
-
-## 5. Reservar Assento Antecipadamente
-
-**Ator:** Cliente Fidelidade
-
-### Fluxo Principal
-
-1. O cliente fidelidade acessa o sistema.
-2. O sistema identifica seu status especial.
-3. O cliente escolhe uma sessão futura.
-4. O sistema permite reserva antecipada do assento.
-
-### Fluxos Alternativos
-
-* **5A – Cliente não é fidelidade:**
-  O sistema bloqueia o benefício.
-
----
-
-## 6. Emitir Ingresso Gratuito (Aniversário)
-
-**Ator:** Cliente Fidelidade
-
-### Fluxo Principal
-
-1. O cliente acessa sua conta.
-2. O sistema verifica se está no mês de aniversário.
-3. O sistema libera a opção de ingresso gratuito.
-4. O cliente seleciona sessão.
-5. O sistema emite o ingresso gratuito.
-
-### Fluxos Alternativos
-
-* **6A – Fora do mês de aniversário:**
-  O sistema informa que o benefício não está disponível.
-
----
-
-## 7. Gerenciar Filmes
-
-**Ator:** Administrador
-
-### Fluxo Principal
-
-1. O administrador acessa o painel administrativo.
-2. Seleciona a opção “Gerenciar Filmes”.
-3. O sistema permite cadastrar, editar ou remover filmes.
-4. O sistema salva as alterações.
-
-### Fluxos Alternativos
-
-* **7A – Dados inválidos:**
-  O sistema solicita correção antes de salvar.
-
----
-
-## 8. Gerenciar Salas
-
-**Ator:** Administrador
-
-### Fluxo Principal
-
-1. O administrador acessa o painel.
-2. Seleciona “Gerenciar Salas”.
-3. Cadastra ou edita informações da sala.
-4. O sistema salva as alterações.
-
----
-
-## 9. Gerenciar Sessões
-
-**Ator:** Administrador
-
-### Fluxo Principal
-
-1. O administrador seleciona um filme.
-2. Define sala e horário.
-3. O sistema cria a sessão.
-4. O sistema disponibiliza a sessão para venda.
-
----
-
-## 10. Gerar Relatórios
-
-**Ator:** Administrador
-
-### Fluxo Principal
-
-1. O administrador acessa a área de relatórios.
-2. Seleciona o período desejado.
-3. O sistema gera relatório de vendas e ocupação.
-4. O sistema exibe ou exporta o relatório.
-
----
-
-## 11. Enviar Relatórios à ANCINE
-
-**Ator:** Administrador
-
-### Fluxo Principal
-
-1. O administrador gera o relatório.
-2. Seleciona a opção de envio.
-3. O sistema transmite os dados à ANCINE.
-4. O sistema confirma o envio.
-
-### Fluxos Alternativos
-
-* **11A – Falha no envio:**
-  O sistema informa erro e permite nova tentativa.
-
----
-
-## 12. Consultar Lista Oficial de Filmes da ANCINE
-
-**Ator:** Administrador
-
-### Fluxo Principal
-
-1. O administrador acessa a opção de consulta.
-2. O sistema conecta à base da ANCINE.
-3. O sistema exibe a lista oficial de filmes.
-
-### Fluxos Alternativos
-
-* **12A – Falha na conexão:**
-  O sistema informa indisponibilidade do serviço.
-
-
+## 12. Comprar Meia-Entrada
+<img width="712" height="366" alt="image" src="https://github.com/user-attachments/assets/97430f75-bd6c-4a67-8335-ea5dee8c2ca3" />
 ## Diagrama Casos de Uso
+
+## 13. Validar Direito a meia-entrada
+<img width="706" height="363" alt="image" src="https://github.com/user-attachments/assets/2d13e345-83c4-46a9-a672-8d6dc673b36b" />
+
+
+## 14. Reservar assento antecipadamente
+<img width="705" height="396" alt="image" src="https://github.com/user-attachments/assets/ca74a460-d293-4f91-a63b-7edb3f2a4e6a" />
+
+
+## 15. Emitir Ingresso gratuito
+<img width="714" height="378" alt="image" src="https://github.com/user-attachments/assets/6199914f-5d47-468b-9c5a-698ac598b8e0" />
+
+
+
+
+#Diagrama Casos de Uso
 ![ProjetoCinema](https://github.com/user-attachments/assets/4ac8e473-4fae-4684-967b-61251a120617)
 
