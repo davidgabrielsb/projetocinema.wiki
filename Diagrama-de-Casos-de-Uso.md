@@ -37,7 +37,7 @@
 
 ## 12. Comprar Meia-Entrada
 <img width="712" height="366" alt="image" src="https://github.com/user-attachments/assets/97430f75-bd6c-4a67-8335-ea5dee8c2ca3" />
-## Diagrama Casos de Uso
+
 
 ## 13. Validar Direito a meia-entrada
 <img width="706" height="363" alt="image" src="https://github.com/user-attachments/assets/2d13e345-83c4-46a9-a672-8d6dc673b36b" />
