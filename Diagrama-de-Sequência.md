@@ -34,6 +34,7 @@
 
 
 ## 11. Emitir Ingressos
+<img width="958" height="526" alt="image" src="https://github.com/user-attachments/assets/793f44b5-48f4-486b-ba5c-c0300d813a2d" />
 
 
 ## 12. Comprar Meia-Entrada
