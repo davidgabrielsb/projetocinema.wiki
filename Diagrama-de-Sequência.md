@@ -1,4 +1,3 @@
-<img width="667" height="331" alt="UC6Sequencia drawio (1)" src="https://github.com/user-attachments/assets/1023e46d-0480-4e09-8d92-2d3250d36075" />
 # Casos de Uso – Sistema de Cinema
 
 ---
