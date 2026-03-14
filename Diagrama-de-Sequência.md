@@ -1,4 +1,4 @@
-
+<img width="667" height="331" alt="UC6Sequencia drawio (1)" src="https://github.com/user-attachments/assets/1023e46d-0480-4e09-8d92-2d3250d36075" />
 # Casos de Uso – Sistema de Cinema
 
 ---
@@ -19,19 +19,19 @@
 <img width="770" height="812" alt="image" src="https://github.com/user-attachments/assets/ff0773d9-65f3-434a-97d7-ff11835d40fd" />
 
 ## 6. Enviar relatórios à ANCINE
-
+<img width="667" height="331" alt="UC6Sequencia drawio (1)" src="https://github.com/user-attachments/assets/1023e46d-0480-4e09-8d92-2d3250d36075" />
 
 ## 7. Consultar Filmes em Cartaz
-
+<img width="901" height="461" alt="UC7Sequencia drawio (1)" src="https://github.com/user-attachments/assets/09d34de8-232f-4207-8b7c-313d9d2ed440" />
 
 ## 8. Reservar Assento
-
+<img width="739" height="431" alt="UC8Sequencia drawio (1)" src="https://github.com/user-attachments/assets/072e11a4-4103-48b3-90a9-82e10784de7a" />
 
 ## 9. Comprar Ingresso
-
+<img width="721" height="471" alt="UC9Sequencia2 drawio" src="https://github.com/user-attachments/assets/b6264141-a791-4e46-99d2-fcbc748e37de" />
 
 ## 10. Efetuar Pagamento
-
+<img width="579" height="331" alt="UC10SequenciaCorreto drawio" src="https://github.com/user-attachments/assets/ee0ce16e-4a36-41ae-b200-6b998c82a6e5" />
 
 ## 11. Emitir Ingressos
 <img width="958" height="526" alt="image" src="https://github.com/user-attachments/assets/793f44b5-48f4-486b-ba5c-c0300d813a2d" />
