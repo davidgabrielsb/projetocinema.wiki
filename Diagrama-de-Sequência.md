@@ -13,7 +13,7 @@
 <img width="864" height="904" alt="image" src="https://github.com/user-attachments/assets/839c74aa-4da2-46d7-ab6f-6edd36b391f4" />
 
 ## 4. Gerenciar Sessões
-<img width="1282" height="1082" alt="image" src="https://github.com/user-attachments/assets/45de9381-4c7a-40fe-94b3-aac7de94895d" />
+<img width="1208" height="1104" alt="image" src="https://github.com/user-attachments/assets/abb888d4-b28f-4f58-8619-c8d6d01f3b1b" />
 
 ## 5. Gerar Relatórios
 <img width="770" height="812" alt="image" src="https://github.com/user-attachments/assets/ff0773d9-65f3-434a-97d7-ff11835d40fd" />
