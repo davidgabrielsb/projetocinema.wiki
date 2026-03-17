@@ -1,1 +1,1 @@
-![DiagramaDeClasses](https://github.com/user-attachments/assets/485bd341-e2c6-4f09-8e92-b504def3cef8)
+![Diagrama de Classes 2 ](https://github.com/user-attachments/assets/971b9301-8ef3-455f-92ca-9b139c926cd3)
