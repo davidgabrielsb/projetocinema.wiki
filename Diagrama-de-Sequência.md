@@ -40,9 +40,10 @@
 
 <img width="874" height="576" alt="image" src="https://github.com/user-attachments/assets/56619458-375d-4ec0-b2d1-b909a0edc248" />
 
-
-
 ## 13. Validar Direito a meia-entrada
+
+![Diagrama13](https://github.com/user-attachments/assets/ab0864d5-1ae9-4209-8960-b08f958a362c)
+
 
 ## 14. Reservar assento antecipadamente
 
