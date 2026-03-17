@@ -3,7 +3,7 @@
 ---
 
 ## 1. Consultar lista oficial de filmes da ANCINE
-<img width="415" height="325" alt="image" src="https://github.com/user-attachments/assets/820bedeb-c1b1-492e-ab69-32b52d1c0341" />
+<img width="838" height="674" alt="image" src="https://github.com/user-attachments/assets/a7388b14-1c58-4b50-ac12-1d502e7b3b08" />
 
 ## 2. Gerenciar Filmes
 <img width="429" height="426" alt="image" src="https://github.com/user-attachments/assets/15e76e7e-f877-4e44-a805-24e4be81e88b" />
