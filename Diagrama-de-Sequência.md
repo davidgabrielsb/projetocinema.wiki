@@ -47,5 +47,10 @@
 
 ## 14. Reservar assento antecipadamente
 
+![Diagrama14](https://github.com/user-attachments/assets/f4c678b0-89db-42c0-a97d-5427e1e1bfb4)
+
 
 ## 15. Emitir Ingresso gratuito
+
+![Diagrama15](https://github.com/user-attachments/assets/aa34866a-6c1a-4472-986a-847fa865d4f1)
+
