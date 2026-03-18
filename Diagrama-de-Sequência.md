@@ -19,7 +19,7 @@
 <img width="426" height="342" alt="image" src="https://github.com/user-attachments/assets/502b84d3-8d78-4be5-b62a-36a5aa1b50de" />
 
 ## 6. Enviar relatórios à ANCINE
-<img width="930" height="750" alt="UC6SequenciaCorrigido drawio" src="https://github.com/user-attachments/assets/d05843cf-ef63-4fc9-973f-332940492041" />
+<img width="930" height="750" alt="UC6Sequencia4 drawio" src="https://github.com/user-attachments/assets/5333a670-a571-48d7-b3b1-c212e45c7048" />
 
 ## 7. Consultar Filmes em Cartaz
 <img width="930" height="750" alt="UC7SequenciaCorrigido drawio" src="https://github.com/user-attachments/assets/97115001-d7e9-4687-b989-78817edaace7" />
