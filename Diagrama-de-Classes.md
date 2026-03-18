@@ -1,5 +1,4 @@
 ![Diagrama de Classes 2 ]
+<img width="2771" height="1203" alt="diagrama-classes" src="https://github.com/user-attachments/assets/075b2ac5-b84d-415e-8935-f633c424414d" />
 
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/2dbb904f-2882-4c48-bd37-e15a13304703" width="1000"/>
-</p>
+
