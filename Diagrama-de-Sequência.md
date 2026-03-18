@@ -1,3 +1,4 @@
+
 # Casos de Uso – Sistema de Cinema
 
 ---
@@ -18,19 +19,19 @@
 <img width="426" height="342" alt="image" src="https://github.com/user-attachments/assets/502b84d3-8d78-4be5-b62a-36a5aa1b50de" />
 
 ## 6. Enviar relatórios à ANCINE
-<img width="930" height="750" alt="UC6Sequencia drawio (1)" src="https://github.com/user-attachments/assets/1023e46d-0480-4e09-8d92-2d3250d36075" />
+<img width="930" height="750" alt="UC6SequenciaCorrigido drawio" src="https://github.com/user-attachments/assets/d05843cf-ef63-4fc9-973f-332940492041" />
 
 ## 7. Consultar Filmes em Cartaz
-<img width="930" height="750" alt="UC7Sequencia drawio (1)" src="https://github.com/user-attachments/assets/09d34de8-232f-4207-8b7c-313d9d2ed440" />
+<img width="930" height="750" alt="UC7SequenciaCorrigido drawio" src="https://github.com/user-attachments/assets/97115001-d7e9-4687-b989-78817edaace7" />
 
 ## 8. Reservar Assento
-<img width="930" height="750" alt="UC8Sequencia drawio (1)" src="https://github.com/user-attachments/assets/072e11a4-4103-48b3-90a9-82e10784de7a" />
+<img width="930" height="750" alt="UC8SequenciaCorrigido drawio" src="https://github.com/user-attachments/assets/55c0cf70-ea1b-4d82-8fdc-52956a6f7cb4" />
 
 ## 9. Comprar Ingresso
-<img width="930" height="750" alt="UC9Sequencia2 drawio" src="https://github.com/user-attachments/assets/b6264141-a791-4e46-99d2-fcbc748e37de" />
+<img width="930" height="750" alt="UC9SequenciaCorrigido drawio" src="https://github.com/user-attachments/assets/bba8c2da-2219-41c5-9d94-9615bec02282" />
 
 ## 10. Efetuar Pagamento
-<img width="930" height="750" alt="UC10SequenciaCorreto drawio" src="https://github.com/user-attachments/assets/ee0ce16e-4a36-41ae-b200-6b998c82a6e5" />
+<img width="930" height="750" alt="UC10SequenciaCorrigido drawio" src="https://github.com/user-attachments/assets/3e1ef6f0-28d8-448e-9207-ab7c0b6a5321" />
 
 ## 11. Emitir Ingressos
 <img width="958" height="526" alt="image" src="https://github.com/user-attachments/assets/793f44b5-48f4-486b-ba5c-c0300d813a2d" />
