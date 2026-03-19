@@ -43,8 +43,7 @@
 
 ## 13. Validar Direito a meia-entrada
 
-![Diagrama13](https://github.com/user-attachments/assets/ab0864d5-1ae9-4209-8960-b08f958a362c)
-
+![Diagrama13](https://github.com/user-attachments/assets/c81c3b12-44c2-4f79-9709-fbfd12cc8468)
 
 ## 14. Reservar assento antecipadamente
 
