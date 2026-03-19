@@ -16,7 +16,7 @@
 <img width="575" height="547" alt="image" src="https://github.com/user-attachments/assets/8ae84ee1-a385-47a7-ad3a-e74f3a02cd82" />
 
 ## 5. Gerar Relatórios
-<img width="426" height="342" alt="image" src="https://github.com/user-attachments/assets/502b84d3-8d78-4be5-b62a-36a5aa1b50de" />
+![Diagrama5](https://github.com/user-attachments/assets/01fe8a3e-402a-4ecb-91a7-e5e5755c3f57)
 
 ## 6. Enviar relatórios à ANCINE
 <img width="930" height="750" alt="UC6Sequencia4 drawio" src="https://github.com/user-attachments/assets/5333a670-a571-48d7-b3b1-c212e45c7048" />
