@@ -38,8 +38,8 @@
 
 
 ## 12. Comprar Meia-Entrada
-![Diagrama12 (1)](https://github.com/user-attachments/assets/3a820937-3fdb-4a45-b79a-62d267fd1c5a)
 
+![Diagrama12 (2)](https://github.com/user-attachments/assets/bed5dbf6-e57a-4f2e-8718-0b8701fa5fe9)
 
 
 ## 13. Validar Direito a meia-entrada
