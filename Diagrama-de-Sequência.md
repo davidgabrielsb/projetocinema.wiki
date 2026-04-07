@@ -4,19 +4,19 @@
 ---
 
 ## 1. Consultar lista oficial de filmes da ANCINE
-<img width="838" height="674" alt="image" src="https://github.com/user-attachments/assets/a7388b14-1c58-4b50-ac12-1d502e7b3b08" />
+<img width="768" height="676" alt="image" src="https://github.com/user-attachments/assets/02dd3732-5e57-4ffd-8b54-91327f4ef60c" />
 
 ## 2. Gerenciar Filmes
-<img width="429" height="426" alt="image" src="https://github.com/user-attachments/assets/15e76e7e-f877-4e44-a805-24e4be81e88b" />
+<img width="644" height="634" alt="image" src="https://github.com/user-attachments/assets/3c617570-a886-418a-84e3-66e9ca68b158" />
 
 ## 3. Gerenciar Salas
-<img width="438" height="413" alt="image" src="https://github.com/user-attachments/assets/1d0ad393-9acb-4992-b243-57c46c745e32" />
+<img width="654" height="654" alt="image" src="https://github.com/user-attachments/assets/f27cf951-b8f4-40f4-b840-9a7077691411" />
 
 ## 4. Gerenciar Sessões
-<img width="575" height="547" alt="image" src="https://github.com/user-attachments/assets/8ae84ee1-a385-47a7-ad3a-e74f3a02cd82" />
+<img width="862" height="592" alt="image" src="https://github.com/user-attachments/assets/0bbf6111-1ef1-4bf4-bb98-edd79eddcdb5" />
 
 ## 5. Gerar Relatórios
-![Diagrama5](https://github.com/user-attachments/assets/01fe8a3e-402a-4ecb-91a7-e5e5755c3f57)
+<img width="774" height="668" alt="image" src="https://github.com/user-attachments/assets/fbddc2a2-df99-44f8-b863-f50e39a3df37" />
 
 ## 6. Enviar relatórios à ANCINE
 <img width="930" height="750" alt="UC6Sequencia4 drawio" src="https://github.com/user-attachments/assets/5333a670-a571-48d7-b3b1-c212e45c7048" />
