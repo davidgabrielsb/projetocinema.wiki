@@ -39,18 +39,13 @@
 
 ## 12. Comprar Meia-Entrada
 
-![Diagrama12 (2)](https://github.com/user-attachments/assets/bed5dbf6-e57a-4f2e-8718-0b8701fa5fe9)
+![Diagrama12](https://github.com/user-attachments/assets/7220803b-b57a-473d-b71d-3e7fc021070e)
 
-
-## 13. Validar Direito a meia-entrada
-
-![Diagrama13](https://github.com/user-attachments/assets/c81c3b12-44c2-4f79-9709-fbfd12cc8468)
-
-## 14. Reservar assento antecipadamente
+## 13. Reservar assento antecipadamente
 
 ![Diagrama14 (1)](https://github.com/user-attachments/assets/ae213939-b16f-41a5-99b2-f0cd1a0b9d07)
 
-## 15. Emitir Ingresso gratuito
+## 14. Emitir Ingresso gratuito
 
 ![Diagrama15](https://github.com/user-attachments/assets/fc9eb6f3-e9fe-44b1-8bcc-d4c879cae834)
 
