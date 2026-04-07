@@ -50,5 +50,6 @@
 
 
 # Diagrama Casos de Uso
-![ProjetoCinema](https://github.com/user-attachments/assets/4ac8e473-4fae-4684-967b-61251a120617)
+![Diagrama de Casos de Uso](https://github.com/user-attachments/assets/158d42da-6362-4320-8925-fb0406fcc71d)
+
 
