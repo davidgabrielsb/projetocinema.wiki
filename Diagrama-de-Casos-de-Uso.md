@@ -39,13 +39,10 @@
 ## 12. Comprar Meia-Entrada
 <img width="1000" height="1317" alt="12_UC_12_Comprar_meia_entrada" src="https://github.com/user-attachments/assets/5d65b5a9-d64c-4344-8b63-1800dfa3bd64" />
 
-## 13. Validar Direito a meia-entrada
-<img width="1000" height="1294" alt="13_UC_13_Validar_Direito_a_meia_entrada" src="https://github.com/user-attachments/assets/594404fb-1175-4518-a7f3-feb9e52d8d1e" />
-
-## 14. Reservar assento antecipadamente
+## 13. Reservar assento antecipadamente
 <img width="1000" height="1363" alt="14_UC_14_Reservar_assento_antecipadamente" src="https://github.com/user-attachments/assets/e42cc372-0b53-4f89-9a31-3ab8c184113f" />
 
-## 15. Emitir Ingresso gratuito
+## 14. Emitir Ingresso gratuito
 <img width="1000" height="1340" alt="15_UC_15_Emitir_ingresso_gratuito_Anivers_rio_" src="https://github.com/user-attachments/assets/8c644633-897e-4d33-9533-3de11c1ca5e8" />
 
 
