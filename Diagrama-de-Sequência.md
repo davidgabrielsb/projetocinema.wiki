@@ -34,7 +34,8 @@
 <img width="930" height="750" alt="UC10SequenciaCorrigido drawio" src="https://github.com/user-attachments/assets/3e1ef6f0-28d8-448e-9207-ab7c0b6a5321" />
 
 ## 11. Emitir Ingressos
-![Diagrama11](https://github.com/user-attachments/assets/e4cdae53-644c-4311-a7c2-d7ad936a7307)
+
+![Diagrama11 (1)](https://github.com/user-attachments/assets/a543e42c-05d5-4012-9cca-cbc01db712e4)
 
 
 ## 12. Comprar Meia-Entrada
