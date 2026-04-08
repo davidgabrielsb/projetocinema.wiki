@@ -33,19 +33,15 @@
 ## 10. Efetuar Pagamento
 <img width="930" height="750" alt="DiagramaDeSequencia10 drawio" src="https://github.com/user-attachments/assets/18bc37e0-4248-4606-bcf8-3af603e771f0" />
 
-## 11. Emitir Ingressos
-
-![Diagrama11 (1)](https://github.com/user-attachments/assets/a543e42c-05d5-4012-9cca-cbc01db712e4)
-
-## 12. Comprar Meia-Entrada
+## 11. Comprar Meia-Entrada
 
 ![Diagrama12](https://github.com/user-attachments/assets/7220803b-b57a-473d-b71d-3e7fc021070e)
 
-## 13. Reservar assento antecipadamente
+## 12. Reservar assento antecipadamente
 
 ![Diagrama14 (1)](https://github.com/user-attachments/assets/ae213939-b16f-41a5-99b2-f0cd1a0b9d07)
 
-## 14. Emitir Ingresso gratuito
+## 13. Emitir Ingresso gratuito
 
 ![Diagrama15](https://github.com/user-attachments/assets/fc9eb6f3-e9fe-44b1-8bcc-d4c879cae834)
 
