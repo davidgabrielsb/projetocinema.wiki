@@ -33,13 +33,13 @@
 ## 10. Efetuar Pagamento
 <img width="1000" height="1363" alt="10_UC_10_Efetuar_Pagamento" src="https://github.com/user-attachments/assets/1f8f5714-0114-47b3-b4bc-f06eda6fde4e" />
 
-## 12. Comprar Meia-Entrada
+## 11. Comprar Meia-Entrada
 <img width="1000" height="1317" alt="12_UC_12_Comprar_meia_entrada" src="https://github.com/user-attachments/assets/5d65b5a9-d64c-4344-8b63-1800dfa3bd64" />
 
-## 13. Reservar assento antecipadamente
+## 12. Reservar assento antecipadamente
 <img width="1000" height="1363" alt="14_UC_14_Reservar_assento_antecipadamente" src="https://github.com/user-attachments/assets/e42cc372-0b53-4f89-9a31-3ab8c184113f" />
 
-## 14. Emitir Ingresso gratuito
+## 13. Emitir Ingresso gratuito
 <img width="1000" height="1340" alt="15_UC_15_Emitir_ingresso_gratuito_Anivers_rio_" src="https://github.com/user-attachments/assets/8c644633-897e-4d33-9533-3de11c1ca5e8" />
 
 
