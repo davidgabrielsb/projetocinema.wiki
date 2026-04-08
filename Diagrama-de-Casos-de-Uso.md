@@ -33,9 +33,6 @@
 ## 10. Efetuar Pagamento
 <img width="1000" height="1363" alt="10_UC_10_Efetuar_Pagamento" src="https://github.com/user-attachments/assets/1f8f5714-0114-47b3-b4bc-f06eda6fde4e" />
 
-## 11. Emitir Ingressos
-<img width="1000" height="1294" alt="11_UC_11_Emitir_Ingresso" src="https://github.com/user-attachments/assets/2cb3dd66-ace8-42a5-b802-42790eaf5736" />
-
 ## 12. Comprar Meia-Entrada
 <img width="1000" height="1317" alt="12_UC_12_Comprar_meia_entrada" src="https://github.com/user-attachments/assets/5d65b5a9-d64c-4344-8b63-1800dfa3bd64" />
 
