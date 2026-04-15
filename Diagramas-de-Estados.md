@@ -4,7 +4,7 @@
 
 ## Diagrama Pagamento
 
-![EstadosPagamento (1)](https://github.com/user-attachments/assets/adc7778e-eab8-4aa2-8dda-fd9489c5e841)
+<img width="410" height="651" alt="EstadosPagamento" src="https://github.com/user-attachments/assets/30f65889-fc12-4468-8520-69339bfe5c05" />
 
 ## Diagrama Ingresso 
 
