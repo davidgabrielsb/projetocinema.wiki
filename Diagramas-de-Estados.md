@@ -1,6 +1,6 @@
 ## Diagrama Reserva
 
-![EstadosReserva (1)](https://github.com/user-attachments/assets/5d7045c8-5651-4f85-bf0a-b24c8498e834)
+<img width="420" height="626" alt="EstadosReserva" src="https://github.com/user-attachments/assets/7239cec7-f201-442e-bbe4-96744b6d52ae" />
 
 ## Diagrama Pagamento
 
