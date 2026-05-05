@@ -4,49 +4,50 @@
 ---
 
 ## 1. Consultar lista oficial de filmes da ANCINE
-<img width="1000" height="1340" alt="01_UC_01_Consultar_lista_oficial_de_filmes_da_ANCINE" src="https://github.com/user-attachments/assets/a174249c-670b-40b9-9484-64318dab6381" />
+<img width="711" height="745" alt="image" src="https://github.com/user-attachments/assets/bf6bb41e-bf1d-4b5b-83e6-789fb3486d64" />
 
 ## 2. Gerenciar Filmes
-<img width="1000" height="1409" alt="02_UC_02_Gerenciar_Filmes" src="https://github.com/user-attachments/assets/b6e52272-a690-49ec-9947-452b0d1cbde1" />
+<img width="719" height="789" alt="image" src="https://github.com/user-attachments/assets/977a4553-4db4-4cfe-b179-99696f5981cd" />
 
 ## 3. Gerenciar Salas
-<img width="1000" height="1386" alt="03_UC_03_Gerenciar_Salas" src="https://github.com/user-attachments/assets/c13ebc76-55cf-48f3-adb7-c0783ec76315" />
+<img width="643" height="708" alt="image" src="https://github.com/user-attachments/assets/d299afef-1a06-47c6-aafb-a93385e2bd6c" />
 
 ## 4. Gerenciar Sessões
-<img width="1000" height="1317" alt="04_UC_04_Gerenciar_Sess_es" src="https://github.com/user-attachments/assets/74188ce1-0e88-4018-bf28-0b0cd98a7e87" />
+<img width="643" height="740" alt="image" src="https://github.com/user-attachments/assets/43dd045b-785f-46c9-8ab7-4301a93ff55a" />
 
 ## 5. Gerar Relatórios
-<img width="1000" height="1271" alt="05_UC_05_Gerar_Relat_rios" src="https://github.com/user-attachments/assets/c899840c-571d-4805-b296-44e47d6bf8f2" />
+<img width="643" height="691" alt="image" src="https://github.com/user-attachments/assets/b5a48776-5456-4e33-844a-b7fca923a893" />
 
 ## 6. Enviar relatórios à ANCINE
-<img width="1000" height="1317" alt="06_UC_06_Enviar_relat_rios_ANCINE" src="https://github.com/user-attachments/assets/5d72c2e6-bdb7-40db-9852-ba6b763e443b" />
+<img width="642" height="770" alt="image" src="https://github.com/user-attachments/assets/ff127c5c-06d7-43c0-b6e2-9332ddda5432" />
 
 ## 7. Consultar Filmes em Cartaz
-<img width="1000" height="1363" alt="07_UC_07_Consultar_Filmes_em_Cartaz" src="https://github.com/user-attachments/assets/27e3e05c-8a4a-4b78-9b4a-a4f914b5d972" />
+<img width="639" height="723" alt="image" src="https://github.com/user-attachments/assets/330ad4c6-c87e-4288-aaf7-c05faf760d19" />
 
 ## 8. Reservar Assento
-<img width="1000" height="1271" alt="08_UC_08_Reservar_assento" src="https://github.com/user-attachments/assets/8646def8-dace-4ed2-abee-1068fe2961c7" />
+<img width="645" height="722" alt="image" src="https://github.com/user-attachments/assets/7cc281dd-4138-4462-b95d-bdb15648debc" />
 
 ## 9. Comprar Ingresso
-<img width="1000" height="1363" alt="09_UC_09_Comprar_Ingresso" src="https://github.com/user-attachments/assets/3cb15dc4-f08e-4dc5-8c1c-a2217ebf6014" />
+<img width="644" height="698" alt="image" src="https://github.com/user-attachments/assets/bc7b1dc7-24df-41c3-b939-6aa7a6d1fdeb" />
 
 ## 10. Efetuar Pagamento
-<img width="1000" height="1363" alt="10_UC_10_Efetuar_Pagamento" src="https://github.com/user-attachments/assets/1f8f5714-0114-47b3-b4bc-f06eda6fde4e" />
+<img width="643" height="704" alt="image" src="https://github.com/user-attachments/assets/89a5af72-e3e9-44de-bc1f-bee347e41657" />
 
 ## 11. Comprar Meia-Entrada
-<img width="1000" height="1317" alt="12_UC_12_Comprar_meia_entrada" src="https://github.com/user-attachments/assets/5d65b5a9-d64c-4344-8b63-1800dfa3bd64" />
+<img width="648" height="701" alt="image" src="https://github.com/user-attachments/assets/1b918fa6-f864-49f8-b4f9-3fecb00347e7" />
 
 ## 12. Reservar assento antecipadamente
-<img width="1000" height="1363" alt="14_UC_14_Reservar_assento_antecipadamente" src="https://github.com/user-attachments/assets/e42cc372-0b53-4f89-9a31-3ab8c184113f" />
+<img width="644" height="756" alt="image" src="https://github.com/user-attachments/assets/5aec39dd-634b-42ee-ad22-26da8a4118a6" />
 
 ## 13. Emitir Ingresso gratuito
-<img width="1000" height="1340" alt="15_UC_15_Emitir_ingresso_gratuito_Anivers_rio_" src="https://github.com/user-attachments/assets/8c644633-897e-4d33-9533-3de11c1ca5e8" />
+<img width="644" height="751" alt="image" src="https://github.com/user-attachments/assets/ba6b21d1-e60b-40da-998d-3aee9fafc7f7" />
+
 
 
 
 
 
 # Diagrama Casos de Uso
-![Diagrama de Casos de Uso](https://github.com/user-attachments/assets/158d42da-6362-4320-8925-fb0406fcc71d)
+<img width="1293" height="721" alt="image" src="https://github.com/user-attachments/assets/b7aa1dc9-7d87-49b3-a50c-b318954a108a" />
 
 
