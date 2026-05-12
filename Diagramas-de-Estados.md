@@ -15,3 +15,19 @@
 
 !<img width="821" height="516" alt="image" src="https://github.com/user-attachments/assets/950603bd-27fc-452d-986f-116391a0ad59" />
 
+## Diagrama Sala
+
+<img width="715" height="677" alt="DiagramaEstadosSalaCerto" src="https://github.com/user-attachments/assets/204b2a75-328f-41d8-a889-849f64116855" />
+
+## Diagrama Sessao
+
+<img width="715" height="677" alt="DiagramaEstadosSessaoCerto2" src="https://github.com/user-attachments/assets/219c88a4-9c10-48ab-a905-3a871ddf3a48" />
+
+## Diagrama Cinema (Unidade)
+
+<img width="715" height="677" alt="DiagramaEstadosCinema" src="https://github.com/user-attachments/assets/966f1db3-4a7c-4c4b-98a5-d8d48876e5ac" />
+
+
+
+
+
