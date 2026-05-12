@@ -27,6 +27,21 @@
 
 <img width="715" height="677" alt="DiagramaEstadosCinema" src="https://github.com/user-attachments/assets/966f1db3-4a7c-4c4b-98a5-d8d48876e5ac" />
 
+## Diagrama Serviço Ancine
+
+<img width="712" height="475" alt="image" src="https://github.com/user-attachments/assets/75d93a77-c53b-42cd-8dce-33d034cf43e4" />
+
+## Diagrama Administrador
+
+<img width="772" height="631" alt="image" src="https://github.com/user-attachments/assets/2f73346f-ba99-47d4-999f-fbd99d9d92b1" />
+
+
+
+## Diagrama Relatório
+
+<img width="772" height="400" alt="image" src="https://github.com/user-attachments/assets/84f9b659-7153-46ce-b9ee-c4e3168b2b94" />
+
+
 
 
 
