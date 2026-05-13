@@ -41,8 +41,14 @@
 
 <img width="772" height="400" alt="image" src="https://github.com/user-attachments/assets/84f9b659-7153-46ce-b9ee-c4e3168b2b94" />
 
+## Diagramna Cliente
+
+<img width="651" height="704" alt="EstadosCliente (1)" src="https://github.com/user-attachments/assets/f233de1e-4473-4c8d-a413-63d9e24e4a5f" />
 
 
+## Diagrama Filme
+<img width="568" height="794" alt="EstadosFilme (1)" src="https://github.com/user-attachments/assets/9b68bbb5-2073-4be7-a884-bb05954fb7ad" />
 
-
+# Diagrama Cliente Fidelidade
+<img width="802" height="744" alt="EstadosFidelidade" src="https://github.com/user-attachments/assets/84dfb9f5-f44d-44d6-bcb3-fd6c0e18f0ed" />
 
